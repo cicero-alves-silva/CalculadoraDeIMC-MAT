@@ -53,7 +53,16 @@ public class TelaCalculoController {
                             }
                         }
                         case "IDOSO" -> {
-
+                            if (imc <= 22) {
+                                lbResultado.setText("BAIXO PESO");
+                                lbResultado.setStyle("-fx-text-fill: #B22222");
+                            } else if (imc > 22 && imc < 27) {
+                                lbResultado.setText("PESO NORMAL");
+                                lbResultado.setStyle("-fx-text-fill: #008000");
+                            } else {
+                                lbResultado.setText("SOBREPESO");
+                                lbResultado.setStyle("-fx-text-fill: #B22222");
+                            }
                         }
                     }
                 } else {
